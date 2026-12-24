@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:27:19.121021+00:00",
+  "updated_at": "2026-12-24T22:34:44.379375+00:00",
   "count": 50,
   "items": [
     {
@@ -332,18 +332,18 @@
       "status": "completed"
     },
     {
-      "id": "1044287a-73df-48d0-b0b2-5327f32dd651",
-      "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run - Digital Colored Comics",
-      "cover": "https://uploads.mangadex.org/covers/1044287a-73df-48d0-b0b2-5327f32dd651/92e82cbb-de1e-47f0-a3ae-22f480a59994.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
       "id": "61830b36-1712-4b7b-9421-f671e9ced6d3",
       "title": "تَعَلُم حب زميلتي القططية",
       "cover": "https://uploads.mangadex.org/covers/61830b36-1712-4b7b-9421-f671e9ced6d3/ce6d27a5-a1bb-42e0-96a9-c1405964d39d.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
+    },
+    {
+      "id": "1044287a-73df-48d0-b0b2-5327f32dd651",
+      "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run - Digital Colored Comics",
+      "cover": "https://uploads.mangadex.org/covers/1044287a-73df-48d0-b0b2-5327f32dd651/92e82cbb-de1e-47f0-a3ae-22f480a59994.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
     },
     {
       "id": "4f3bcae4-2d96-4c9d-932c-90181d9c873e",
